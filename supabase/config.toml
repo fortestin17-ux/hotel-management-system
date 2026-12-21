@@ -1,0 +1,3 @@
+# Supabase CLI binding. Set project_id to your own project ref, or run
+# `supabase link` and let the CLI write it.
+project_id = "your-project-ref"
